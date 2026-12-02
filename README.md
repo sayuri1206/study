@@ -45,8 +45,8 @@ extract_questions_before2019.py：基本情報技術者試験の過去問から�
 extract_questions_after2023.py：基本情報技術者試験の過去問からデータ収集
 
 ### ファインチューニング用問題生成  
-all_part_.py：単語と説明のファイルかファインチューニング用問題生成  
-reviewed_json_to_alpaca.py：↑生成した問題をalpaca形式のファンチューニングできるようよう整形  
+all_part_.py：単語と説明のファイルかファインチューニング用問題生成(AQG)  
+reviewed_json_to_alpaca.py：↑生成した問題(AQG)をalpaca形式のファンチューニングできるようよう整形  
 count_alpaca_terms.py：↑の確認用  
 train_qwen_lora.py：モデルのファインチューニングを行う  
 Inference_.py：問題生成  
