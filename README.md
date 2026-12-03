@@ -44,6 +44,11 @@ GetWiki.py：手動収集時補助的利用
 extract_questions_before2019.py：基本情報技術者試験の過去問からデータ収集(環境移動が必要・光学文字認識OCRのため不完全、データにするには手動)  
 extract_questions_after2023.py：基本情報技術者試験の過去問からデータ収集
 
+### モデル
+Qwen/Qwen2.5-7B-Instruct：ベースモデル  
+qwen7b_lora_output_：AQGをファインチューニングしたモデル  
+qwen7b_lora_output_fe_：feの過去問をファインチューニングしたモデル  
+
 ### ファインチューニング用問題生成  
 all_part_.py：単語と説明のファイルかファインチューニング用問題生成(AQG)  
 reviewed_json_to_alpaca.py：↑生成した問題(AQG)をalpaca形式のファンチューニングできるようよう整形  
@@ -236,3 +241,5 @@ CBT方式：2023～2025年度　20問  計54問
 あと2年分？抽出してファインチューニング、添削(評価)ファイルで評価  
 人での目視評価
 
+fe_hand_nopict_csv_to_alpaca.pyで基本情報技術者試験の過去問を整形したものをalpaca形式のファンチューニングできるjsonに変換  
+feの過去問をファインチューニングしたモデル：qwen7b_lora_output_fe_1202  
