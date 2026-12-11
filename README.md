@@ -258,5 +258,29 @@ D. [D]\n
 人で評価
 
 AQGのinputは用語と説明であるのに対し
-feのinputを用語にしてしまったことを発見
-257/432wikipediaAPIで自動抽出
+feのinputを用語にしてしまったことを発見  
+257/432wikipediaAPIで自動抽出  
+
+2026/12/11  
+[20261211.pptx](https://github.com/user-attachments/files/36194441/20261211.pptx)  
+論文記載内容  
+実験サーバー  
+基本情報技術者試験  
+Sentence BERT  
+LLM(大規模言語モデル)  
+systemprompt・userprompt  
+・推論時の技術(デコーディング)  
+Temperature  
+Top-p sampling  
+・推論時の技術(プロンプト)  
+few-shot  
+In-context learning  
+光学文字認識OCR
+--------  
+成果  
+[数値]・QwenのAQGの限界・top-P・temperatureの実験〇添削(評価)ファイルでの結果  
+[数値なし]〇人による評価  
+
+先行研究との違いを明確化・各変更ごとに実験
+
+feのwikipedia情報を400/432収集
