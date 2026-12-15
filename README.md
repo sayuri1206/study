@@ -53,8 +53,9 @@ qwen7b_lora_output_fe_：feの過去問をファインチューニングした�
 all_part_.py：単語と説明のファイルかファインチューニング用問題生成(AQG)  
 reviewed_json_to_alpaca.py：↑生成した問題(AQG)をalpaca形式のファンチューニングできるようよう整形  
 count_alpaca_terms.py：↑の確認用  
-fe_hand_nopict_csv_to_alpaca.py：基本情報技術者試験を整形したものをalpaca形式のファンチューニングできるようよう整形 
+fe_hand_nopict_csv_to_alpaca.py：基本情報技術者試験を整形したものをalpaca形式のファンチューニングできるようよう整形  
 (1210)：wikipediaからtermの要約取得  
+(1215)：wikipediaからtermの要約取得、取得できたものだけalpaca形式のファンチューニングできるようよう整形  
 train_qwen_lora.py：モデルのファインチューニングを行う  
 Inference_.py：問題生成  
 test_questions_.py：問題生成最終チェック用(評価)
@@ -283,4 +284,5 @@ In-context learning
 
 先行研究との違いを明確化・各変更ごとに実験
 
-feのwikipedia情報を400/432収集
+feのwikipedia情報を400/432収集  
+また、termをwikipediaAPIで取得できるように手動抽出
