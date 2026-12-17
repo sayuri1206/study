@@ -56,6 +56,7 @@ count_alpaca_terms.py：↑の確認用
 fe_hand_nopict_csv_to_alpaca.py：基本情報技術者試験を整形したものをalpaca形式のファンチューニングできるようよう整形  
 (1210)：wikipediaからtermの要約取得  
 (1215)：wikipediaからtermの要約取得、取得できたものだけalpaca形式のファンチューニングできるようよう整形  
+alpaca_mix：基本情報技術者試験の過去問とAQGを各185問ずつランダムに取得しalpaca形式のファンチューニングできるようよう整形  
 train_qwen_lora.py：モデルのファインチューニングを行う  
 Inference_.py：問題生成  
 test_questions_.py：問題生成最終チェック用(評価)
